@@ -1,4 +1,4 @@
-1. 1. 1. 1. 1. View:
+View:
 
 1. Commmon
 1. DialogProvider
