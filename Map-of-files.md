@@ -4,17 +4,17 @@ View:
 1. DialogProvider
 1. Edata
 1. UI configuration when viewing Edata types?
-1. * Extension
+* Extension
 1. Includes various data converters, like color (bugged?)
-1. * Images
+* Images
 1. UI image files
-1. * Mesh
+* Mesh
 1. Mesh viewers
-1. * Ndfbin
+* Ndfbin
 1. Main program UI
-1. * SpinningWheel
+* SpinningWheel
 1. animation of saving signs
-1. * VersionManager
+* VersionManager
 1. returns version of various components of modding suite?
 * SettingsView.xaml
 
