@@ -1,8 +1,8 @@
 View:
 
-1. * Commmon
-1. * DialogProvider
-1. * Edata
+1. Commmon
+1. DialogProvider
+1. Edata
 UI configuration when viewing Edata types?
 * Extension
 Includes various data converters, like color (bugged?)
